@@ -23,3 +23,5 @@ this repository contains all 10 practical assignments for the BSCS VSC5 course.
 -VS Code
 ## Purpose
 To learn version control,repository management,branching,merging,and collaboration
+## Learning Progress
+Learning Git branching and merging.

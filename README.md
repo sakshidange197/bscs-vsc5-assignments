@@ -25,4 +25,8 @@ this repository contains all 10 practical assignments for the BSCS VSC5 course.
 To learn version control,repository management,branching,merging,and collaboration
 ## Learning Progress
 Learning Git branching and merging.
+ HEAD
 This is the updated main branch version.
+
+This is the main branch version.
+This is the final resolved version. 
